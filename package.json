@@ -74,8 +74,8 @@
     "sonner": "^0.7.0",
     "tailwind-merge": "^1.14.0",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^3.22.2",
-    "wait-on": "^8.0.5"
+    "wait-on": "^8.0.5",
+    "zod": "^3.22.2"
   },
   "devDependencies": {
     "@types/node": "^20.5.9",
@@ -97,36 +97,36 @@
     "postcss": "^8.4.29",
     "tailwindcss": "^3.3.3",
     "typescript": "^5.2.2",
-    "vite": "^5.4.20"
+    "vite": "^5.4.21"
   },
   "build": {
-  "appId": "com.sakar.guard",
-  "productName": "Guard Controls",
-  "files": [
-    "dist/**",
-    "electron.mjs",
-    "preload.js",
-    "package.json"
-  ],
-  "extraFiles": [
-    {
-      "from": "resources/app/main",
-      "to": "app/main"
+    "appId": "com.sakar.guard",
+    "productName": "Guard Controls",
+    "files": [
+      "dist/**",
+      "electron.mjs",
+      "preload.js",
+      "package.json"
+    ],
+    "extraFiles": [
+      {
+        "from": "resources/app/main",
+        "to": "app/main"
+      }
+    ],
+    "asar": false,
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility"
+    },
+    "directories": {
+      "buildResources": "public"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
     }
-  ],
-  "asar": false,
-  "linux": {
-    "target": ["AppImage"],
-    "category": "Utility"
-  },
-  "directories": {
-    "buildResources": "public"
-  },
-  "nsis": {
-    "oneClick": false,
-    "allowToChangeInstallationDirectory": true
   }
-}
-
-
 }
